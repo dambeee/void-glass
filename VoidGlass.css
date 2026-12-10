@@ -1,0 +1,125 @@
+
+/*
+  VOID GLASS — FIXED BACKGROUND
+  Windows / Vencord
+*/
+
+:root {
+    --void-purple: #9b75ff;
+    --void-blue: #45baff;
+    --void-glass: rgba(13, 10, 28, 0.62);
+    --void-border: rgba(155, 117, 255, 0.22);
+
+    --background-primary: rgba(8, 7, 17, 0.55);
+    --background-secondary: rgba(12, 10, 25, 0.65);
+    --background-tertiary: rgba(5, 5, 13, 0.82);
+
+    --brand-500: #9870ff;
+    --brand-560: #8056ed;
+    --brand-600: #7045d8;
+}
+
+/* BACKGROUND IMAGE */
+body {
+    background: #05040f !important;
+}
+
+#app-mount {
+    min-height: 100vh !important;
+    background:
+        linear-gradient(
+            rgba(5, 4, 15, 0.25),
+            rgba(5, 4, 15, 0.40)
+        ),
+        url("https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=2560&q=90")
+        center / cover no-repeat fixed !important;
+}
+
+/* REMOVE OPAQUE APP BACKGROUNDS */
+#app-mount > div,
+[class*="appMount"],
+[class*="app_"],
+[class*="bg_"],
+[class*="base_"],
+[class*="layers_"],
+[class*="layer_"] {
+    background-color: transparent !important;
+}
+
+/* GLASS SIDEBARS */
+[class*="sidebar_"],
+[class*="members_"],
+[class*="panels_"],
+[class*="guilds_"] {
+    background: rgba(13, 10, 28, 0.68) !important;
+    backdrop-filter: blur(16px) !important;
+}
+
+/* CHAT AREA */
+[class*="chat_"],
+[class*="chatContent_"],
+[class*="content_"] {
+    background: rgba(8, 7, 19, 0.38) !important;
+}
+
+/* GLASS MESSAGE BOX */
+[class*="channelTextArea_"] {
+    background: rgba(15, 12, 30, 0.85) !important;
+    border: 1px solid var(--void-border) !important;
+    border-radius: 15px !important;
+    backdrop-filter: blur(18px) !important;
+}
+
+/* SELECTED CHANNEL */
+[class*="modeSelected"] {
+    background: linear-gradient(
+        90deg,
+        rgba(139, 92, 246, 0.28),
+        rgba(59, 130, 246, 0.13)
+    ) !important;
+    border-radius: 9px !important;
+}
+
+/* MESSAGE HOVER */
+[class*="message"]:hover {
+    background: rgba(139, 92, 246, 0.09) !important;
+    border-radius: 9px !important;
+}
+
+/* POPUPS */
+[class*="menu_"],
+[class*="modal_"],
+[class*="userPopout"] {
+    background: rgba(12, 10, 25, 0.96) !important;
+    border: 1px solid var(--void-border) !important;
+    border-radius: 14px !important;
+    backdrop-filter: blur(20px) !important;
+}
+
+/* BUTTON HOVER */
+button:hover {
+    box-shadow: 0 0 14px rgba(139, 92, 246, 0.3) !important;
+}
+
+/* SCROLLBAR */
+::-webkit-scrollbar {
+    width: 5px !important;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(
+        #9b75ff,
+        #45baff
+    ) !important;
+    border-radius: 20px !important;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent !important;
+}
+
+/* SELECTION */
+::selection {
+    background: rgba(139, 92, 246, 0.45);
+    color: white;
+}
